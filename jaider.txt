@@ -1,5 +1,3 @@
 Nombre: JAIDER DAVID CAICEDO PUENGUENAN
-Programa: Ingeniería electronica 
-Materia: Metodologías de Desarrollo de Software
-Esto hace parte de la rama 
-Semestre: Tercer Semestre
+Código: 202518559 - 3744
+Nombre de ka materia: Desarrollo de Software
